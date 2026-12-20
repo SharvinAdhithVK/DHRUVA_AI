@@ -34,6 +34,21 @@ def _resolve_sqlite_url(url: str) -> str:
     return url
 
 
+def normalize_database_url(url: str) -> str:
+    """
+    Normalize Render/hosted PostgreSQL URLs to use asyncpg while preserving
+    credentials, encoded characters, host, port, database name, and parameters.
+    """
+    cleaned = (url or "").strip()
+    if cleaned.startswith("postgres://"):
+        return "postgresql+asyncpg://" + cleaned[len("postgres://") :]
+    if cleaned.startswith("postgresql://"):
+        return "postgresql+asyncpg://" + cleaned[len("postgresql://") :]
+    if cleaned.startswith("postgresql+asyncpg://"):
+        return cleaned
+    return _resolve_sqlite_url(cleaned)
+
+
 class Settings(BaseSettings):
     # ── App & Environment ─────────────────────────────────────────────────────
     APP_NAME: str = "DHRUVA AI"
@@ -141,7 +156,7 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def _enforce_demo_safety(self) -> "Settings":
-        self.DATABASE_URL = _resolve_sqlite_url(self.DATABASE_URL)
+        self.DATABASE_URL = normalize_database_url(self.DATABASE_URL)
         self.CHROMA_PERSIST_DIR = _resolve_project_path(self.CHROMA_PERSIST_DIR)
         self.EMBED_CACHE_DIR = _resolve_project_path(self.EMBED_CACHE_DIR)
         self.HF_HOME = _resolve_project_path(self.HF_HOME)
