@@ -169,7 +169,7 @@ def test_import_release_bundle_enforces_fk_order():
                 {
                     "chunk_id": "chk_fk_001",
                     "source_id": "src_fk_001",
-                    "section_or_page": "Page 1",
+                    "section_or_page": "Very Long Section Heading " + ("x" * 300),
                     "chunk_index": 0,
                     "text": "Test chunk text.",
                 }
@@ -191,6 +191,9 @@ def test_import_release_bundle_enforces_fk_order():
             await db.execute(text("PRAGMA foreign_keys=ON"))
             rel_id = await import_release_bundle(db, bundle, activate=True)
             assert rel_id == "rel_fk_order_001"
+            from app.db.models import DocumentChunk
+            chk = (await db.execute(select(DocumentChunk).where(DocumentChunk.chunk_id == "chk_fk_001"))).scalar_one()
+            assert len(chk.section_or_page) <= 255
             await db.rollback()
 
     asyncio.run(_run())

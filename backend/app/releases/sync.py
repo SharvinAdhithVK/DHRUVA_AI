@@ -185,11 +185,11 @@ async def import_release_bundle(
             db.add(
                 DocumentVersion(
                     source_id=d["source_id"],
-                    canonical_url=d["canonical_url"],
-                    title=d["title"],
-                    content_hash=d["content_hash"],
-                    raw_artifact_uri=d.get("raw_artifact_uri", ""),
-                    parser_version=d.get("parser_version", "v1"),
+                    canonical_url=str(d["canonical_url"])[:1024],
+                    title=str(d["title"])[:512],
+                    content_hash=str(d["content_hash"])[:64],
+                    raw_artifact_uri=str(d.get("raw_artifact_uri", ""))[:1024],
+                    parser_version=str(d.get("parser_version", "v1"))[:32],
                     effective_from=_iso_to_dt(d.get("effective_from")),
                     effective_to=_iso_to_dt(d.get("effective_to")),
                     last_checked_at=_iso_to_dt(d.get("last_checked_at")) or datetime.now(tz=UTC),
@@ -203,15 +203,16 @@ async def import_release_bundle(
             await db.execute(select(DocumentChunk).where(DocumentChunk.chunk_id == c["chunk_id"]))
         ).scalar_one_or_none()
         if existing_c is None:
+            ptag = c.get("product_tag")
             db.add(
                 DocumentChunk(
-                    chunk_id=c["chunk_id"],
-                    source_id=c["source_id"],
-                    section_or_page=c.get("section_or_page", "main"),
+                    chunk_id=str(c["chunk_id"])[:128],
+                    source_id=str(c["source_id"])[:128],
+                    section_or_page=str(c.get("section_or_page", "main"))[:255],
                     chunk_index=int(c.get("chunk_index", 0)),
                     text=c["text"],
-                    product_tag=c.get("product_tag"),
-                    chunker_version=c.get("chunker_version", "v1"),
+                    product_tag=(str(ptag)[:128] if ptag is not None else None),
+                    chunker_version=str(c.get("chunker_version", "v1"))[:32],
                 )
             )
     await db.flush()
@@ -223,17 +224,17 @@ async def import_release_bundle(
         if existing_f is None:
             db.add(
                 BankingFact(
-                    evidence_id=f["evidence_id"],
-                    source_id=f["source_id"],
-                    product_variant=f["product_variant"],
-                    field_name=f["field_name"],
-                    normalized_value=f["normalized_value"],
-                    unit=f.get("unit", ""),
-                    periodicity=f.get("periodicity", ""),
+                    evidence_id=str(f["evidence_id"])[:128],
+                    source_id=str(f["source_id"])[:128],
+                    product_variant=str(f["product_variant"])[:255],
+                    field_name=str(f["field_name"])[:128],
+                    normalized_value=str(f["normalized_value"])[:255],
+                    unit=str(f.get("unit", ""))[:64],
+                    periodicity=str(f.get("periodicity", ""))[:64],
                     exact_excerpt=f["exact_excerpt"],
                     effective_from=_iso_to_dt(f.get("effective_from")),
                     effective_to=_iso_to_dt(f.get("effective_to")),
-                    review_verdict=f.get("review_verdict", "pending"),
+                    review_verdict=str(f.get("review_verdict", "pending"))[:32],
                 )
             )
     await db.flush()

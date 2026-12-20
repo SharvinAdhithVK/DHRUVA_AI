@@ -160,7 +160,7 @@ async def import_offline_corpus(
                 DocumentChunk(
                     chunk_id=ch.chunk_id,
                     source_id=source_id,
-                    section_or_page=ch.section_or_page,
+                    section_or_page=ch.section_or_page[:255],
                     chunk_index=ch.chunk_index,
                     text=ch.text,
                 )
