@@ -136,3 +136,61 @@ def test_one_time_admin_bootstrap_from_env(monkeypatch):
             assert cnt == 1
 
     asyncio.run(_run())
+
+
+def test_import_release_bundle_enforces_fk_order():
+    """Simulate strict PostgreSQL FK enforcement (PRAGMA foreign_keys=ON) during bundle import."""
+    from sqlalchemy import text
+
+    async def _run():
+        now = datetime.now(tz=UTC).isoformat()
+        bundle = {
+            "schema_version": "dhruva_release_bundle_v1",
+            "release": {
+                "release_id": "rel_fk_order_001",
+                "manifest_hash": "mh_fk_001",
+                "embedding_model": "BAAI/bge-m3",
+                "rerank_model": "BAAI/bge-reranker-v2-m3",
+                "embedding_dim": 1024,
+                "state": "validated",
+                "is_synthetic_test": False,
+            },
+            "documents": [
+                {
+                    "source_id": "src_fk_001",
+                    "canonical_url": "https://www.au.bank.in/personal-banking/savings-account/fk-test",
+                    "title": "FK Order Test Doc",
+                    "content_hash": "hfk001",
+                    "last_checked_at": now,
+                    "is_synthetic_test": False,
+                }
+            ],
+            "chunks": [
+                {
+                    "chunk_id": "chk_fk_001",
+                    "source_id": "src_fk_001",
+                    "section_or_page": "Page 1",
+                    "chunk_index": 0,
+                    "text": "Test chunk text.",
+                }
+            ],
+            "facts": [
+                {
+                    "evidence_id": "ev_fk_001",
+                    "source_id": "src_fk_001",
+                    "product_variant": "AU Savings",
+                    "field_name": "test_field",
+                    "normalized_value": "100",
+                    "exact_excerpt": "Test excerpt 100.",
+                    "review_verdict": "approved",
+                }
+            ],
+            "revocations": [],
+        }
+        async with AsyncSessionLocal() as db:
+            await db.execute(text("PRAGMA foreign_keys=ON"))
+            rel_id = await import_release_bundle(db, bundle, activate=True)
+            assert rel_id == "rel_fk_order_001"
+            await db.rollback()
+
+    asyncio.run(_run())

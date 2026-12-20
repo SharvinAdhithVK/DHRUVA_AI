@@ -196,6 +196,7 @@ async def import_release_bundle(
                     is_synthetic_test=bool(d.get("is_synthetic_test", False)),
                 )
             )
+    await db.flush()
 
     for c in bundle.get("chunks", []):
         existing_c = (
@@ -213,6 +214,7 @@ async def import_release_bundle(
                     chunker_version=c.get("chunker_version", "v1"),
                 )
             )
+    await db.flush()
 
     for f in bundle.get("facts", []):
         existing_f = (
@@ -234,6 +236,7 @@ async def import_release_bundle(
                     review_verdict=f.get("review_verdict", "pending"),
                 )
             )
+    await db.flush()
 
     existing_r = (
         await db.execute(select(Release).where(Release.release_id == release_id))
