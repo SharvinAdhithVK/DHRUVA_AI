@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: dhruva-ai-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile.render
+    plan: free
+    healthCheckPath: /health/live
+    envVars:
+      - key: APP_ENV
+        value: demo
+      - key: HACKATHON_PHASE
+        value: virtual
+      - key: DATABASE_URL
+        fromDatabase:
+          name: dhruva-ai-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: WORKER_API_KEY
+        generateValue: true
+      - key: MODEL_PROVIDER
+        value: remote_worker
+      - key: REDIS_ENABLED
+        value: "false"
+
+databases:
+  - name: dhruva-ai-db
+    plan: free
+    databaseName: dhruva_db
+    user: dhruva

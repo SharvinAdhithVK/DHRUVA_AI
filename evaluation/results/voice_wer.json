@@ -1,0 +1,21 @@
+{
+  "dataset": "synthetic_transcript_smoke_3",
+  "live_mic_wer": "NOT RUN (pending consented native/colloquial recordings)",
+  "samples": [
+    {
+      "language": "en",
+      "wer": 0.0,
+      "cer": 0.0
+    },
+    {
+      "language": "hi",
+      "wer": 0.0,
+      "cer": 0.0
+    },
+    {
+      "language": "hinglish",
+      "wer": 0.0,
+      "cer": 0.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "local_asgi_synthetic_mock",
+  "rss_before_mb": 108.72,
+  "rss_after_mb": 113.22,
+  "run_1_session": {
+    "concurrency": 1,
+    "total_requests": 3,
+    "errors": 0,
+    "rate_limited_429": 0,
+    "p50_ms": 17.65,
+    "p95_ms": 34.61,
+    "p99_ms": 34.61
+  },
+  "run_10_sessions": {
+    "concurrency": 10,
+    "total_requests": 30,
+    "errors": 0,
+    "rate_limited_429": 0,
+    "p50_ms": 174.02,
+    "p95_ms": 278.56,
+    "p99_ms": 298.86
+  }
+}

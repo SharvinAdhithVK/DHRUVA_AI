@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "ask_dhruva_opens_floating": "PASS",
+    "url_unchanged": "PASS",
+    "landing_scrollable": "PASS",
+    "try_dhruva_opens_floating": "PASS",
+    "maximize_and_restore": "PASS",
+    "real_query_and_sources": "PASS",
+    "minimize_close_reopen_preserves_conversation": "PASS",
+    "tablet_floating": "PASS",
+    "mobile_overlay_no_redirect": "PASS",
+    "embedded_widget": "PASS",
+    "admin_route": "PASS"
+  },
+  "measurements": {
+    "desktop_floating_box": {
+      "x": 836,
+      "y": 62,
+      "width": 420,
+      "height": 650
+    }
+  }
+}

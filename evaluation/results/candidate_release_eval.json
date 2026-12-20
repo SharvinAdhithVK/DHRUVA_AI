@@ -1,0 +1,110 @@
+{
+  "candidate_release_id": "rel_au_20261220_110112_050d5d",
+  "results": [
+    {
+      "id": "q1_savings_procedure",
+      "query": "Hi, how can I create a new savings bank account in AU bank? Could you please walk me through the procedure?",
+      "language": "en",
+      "verified_claims": 3,
+      "citations": [
+        "https://www.au.bank.in/personal-banking/savings-account/savings-account-value"
+      ],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 30196.85,
+      "answer": "You can open an AU Savings Account through Video Banking by keeping your PAN and Aadhaar handy and starting the process via AU Video Banking. Alternatively, you can visit your nearest AU branch with your KYC documents and passport-sized photographs, where the team will assist you with the account opening process. You can also call AU Small Finance Bank Customer Care at 1800 1200 1 to get assistance with opening a savings account."
+    },
+    {
+      "id": "q2_digital_savings_docs",
+      "query": "What documents do I need to open a Digital Savings Account with Video KYC?",
+      "language": "en",
+      "verified_claims": 1,
+      "citations": [
+        "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account"
+      ],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 7970.5,
+      "answer": "To open an AU Digital Savings Account with Video KYC, you need to have an Aadhaar Card and a Pan Card."
+    },
+    {
+      "id": "q3_hinglish_savings",
+      "query": "AU Bank mein savings account kaise khol sakta hoon?",
+      "language": "hinglish",
+      "verified_claims": 1,
+      "citations": [
+        "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account"
+      ],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 7408.97,
+      "answer": "AU Digital Savings Account kholne ke liye aapke paas Aadhaar Card aur Pan Card hone chahiye."
+    },
+    {
+      "id": "q4_hindi_savings",
+      "query": "एयू बैंक में बचत खाता कैसे खोल सकते हैं?",
+      "language": "hi",
+      "verified_claims": 0,
+      "citations": [],
+      "rejected": [
+        "c1: unsupported_nonnumeric_claim",
+        "c2: unsupported_nonnumeric_claim",
+        "c3: unsupported_nonnumeric_claim"
+      ],
+      "echo": false,
+      "latency_ms": 8019.49,
+      "answer": "ABSTAINED/FALLBACK"
+    },
+    {
+      "id": "q5_recurring_deposit",
+      "query": "How do I start a Recurring Deposit account online?",
+      "language": "en",
+      "verified_claims": 2,
+      "citations": [
+        "https://www.au.bank.in/personal-banking/digital-banking/au-0101-mobile-banking-app/faqs"
+      ],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 7777.84,
+      "answer": "To start a Recurring Deposit account online, open the AU 0101 App, tap on FD/RD, select Open FD/RD, choose the product, enter the deposit amount, select interest payout frequency, deposit period, and debit account, then click Next. After entering the details for the Recurring Deposit, set maturity instructions, optionally select a nominee, and proceed to book your FD/RD to complete the process online."
+    },
+    {
+      "id": "q6_personal_loan",
+      "query": "What is the maximum personal loan amount I can apply for online?",
+      "language": "en",
+      "verified_claims": 1,
+      "citations": [
+        "https://www.au.bank.in/personal-banking/personal-loan",
+        "https://www.au.bank.in/personal-banking/personal-loan"
+      ],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 7668.78,
+      "answer": "You may apply for a personal loan amount up to ₹15,00,000 online."
+    },
+    {
+      "id": "q7_au0101_app",
+      "query": "Who can use the AU 0101 mobile banking app?",
+      "language": "en",
+      "verified_claims": 2,
+      "citations": [
+        "https://www.au.bank.in/personal-banking/digital-banking/au-0101-mobile-banking-app/faqs"
+      ],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 7514.98,
+      "answer": "The AU 0101 Mobile App can be accessed by anyone, including both AU Small Finance Bank customers and non-customers. AU Small Finance Bank customers can register on the AU 0101 App using their account details or Credit/Debit Card."
+    },
+    {
+      "id": "q8_absent_gold",
+      "query": "What is AU Bank's 2026 Gold Loan interest rate?",
+      "language": "en",
+      "verified_claims": 0,
+      "citations": [],
+      "rejected": [],
+      "echo": false,
+      "latency_ms": 6908.51,
+      "answer": "ABSTAINED/FALLBACK"
+    }
+  ]
+}

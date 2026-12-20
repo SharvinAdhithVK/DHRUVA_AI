@@ -1,0 +1,49 @@
+{
+  "is_synthetic_test": true,
+  "release_id": "rel_dev_synthetic_001",
+  "steps": {
+    "home_loaded": "PASS",
+    "english_verified_citation": {
+      "status": "PASS",
+      "latency_ms": 8084.97
+    },
+    "hinglish_verified": {
+      "status": "PASS",
+      "latency_ms": 8466.98
+    },
+    "hindi_verified": {
+      "status": "PASS",
+      "latency_ms": 8446.07
+    },
+    "product_comparison": {
+      "status": "PASS",
+      "latency_ms": 11043.71
+    },
+    "contextual_followup": {
+      "status": "PASS",
+      "latency_ms": 8578.77
+    },
+    "account_pii_refusal": {
+      "status": "PASS",
+      "latency_ms": 445.81
+    },
+    "microphone_mediarecorder": "TRIGGERED",
+    "host_demo_widget_iframe": {
+      "status": "PASS",
+      "iframes": 1
+    },
+    "admin_login_dashboard": "PASS"
+  },
+  "latencies_ms": [
+    8084.97,
+    8466.98,
+    8446.07,
+    11043.71,
+    8578.77
+  ],
+  "summary": {
+    "p50_ms": 8466.98,
+    "max_ms": 11043.71,
+    "total_queries": 5
+  }
+}

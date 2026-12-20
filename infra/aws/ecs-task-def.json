@@ -1,0 +1,38 @@
+{
+  "family": "dhruva-ai-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "1024",
+  "memory": "2048",
+  "containerDefinitions": [
+    {
+      "name": "dhruva-backend",
+      "image": "<ACCOUNT_ID>.dkr.ecr.ap-south-1.amazonaws.com/dhruva-backend:latest",
+      "essential": true,
+      "portMappings": [{ "containerPort": 8000, "protocol": "tcp" }],
+      "environment": [
+        { "name": "APP_ENV", "value": "production" },
+        { "name": "REDIS_ENABLED", "value": "true" },
+        { "name": "WHISPER_MODEL", "value": "base" },
+        { "name": "WHISPER_DEVICE", "value": "cpu" },
+        { "name": "CHROMA_PERSIST_DIR", "value": "/app/data/chroma_store" }
+      ],
+      "secrets": [
+        { "name": "SECRET_KEY", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/SECRET_KEY" },
+        { "name": "DATABASE_URL", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/DATABASE_URL" },
+        { "name": "REDIS_URL", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/REDIS_URL" },
+        { "name": "AZURE_OPENAI_KEY", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/AZURE_OPENAI_KEY" },
+        { "name": "AZURE_OPENAI_ENDPOINT", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/AZURE_OPENAI_ENDPOINT" },
+        { "name": "AZURE_OPENAI_DEPLOYMENT", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/AZURE_OPENAI_DEPLOYMENT" },
+        { "name": "AZURE_OPENAI_EMBED_ENDPOINT", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/AZURE_OPENAI_EMBED_ENDPOINT" },
+        { "name": "AZURE_OPENAI_EMBED_DEPLOYMENT", "valueFrom": "arn:aws:ssm:ap-south-1:<ACCOUNT_ID>:parameter/dhruva/AZURE_OPENAI_EMBED_DEPLOYMENT" }
+      ],
+      "healthCheck": {
+        "command": ["CMD-SHELL", "curl -f http://localhost:8000/health || exit 1"],
+        "interval": 30,
+        "timeout": 5,
+        "retries": 3
+      }
+    }
+  ]
+}

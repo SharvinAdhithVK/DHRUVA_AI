@@ -1,0 +1,17 @@
+{
+  "viewports": {
+    "desktop_1280x800": "PASS",
+    "tablet_768x1024": "PASS",
+    "mobile_390x844": "PASS"
+  },
+  "checks": {
+    "welcome_screen": "PASS",
+    "minimize_expand_mute": "PASS",
+    "no_internal_ids_in_ui": "PASS",
+    "sources_and_excerpt_drawer": "PASS",
+    "privacy_refusal": "PASS",
+    "session_reset": "PASS",
+    "embedded_widget_isolated": "PASS",
+    "admin_rbac_preserved": "PASS"
+  }
+}

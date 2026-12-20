@@ -1,0 +1,110 @@
+{
+  "release_id": "rel_au_20261219_181553_57db4f",
+  "model_provider": "approved_azure_openai",
+  "azure_deployment": "gpt-4.1-mini",
+  "cpu_threads": 8,
+  "e2e_p50_ms": 18119.75,
+  "e2e_p95_ms": 42002.98,
+  "token_usage": {
+    "prompt_tokens": 8462,
+    "completion_tokens": 1558,
+    "azure_calls": 9
+  },
+  "estimated_cost_usd": 0.005878,
+  "proc_rss_mb": 3145.8,
+  "sys_avail_gb": 1.32,
+  "results": [
+    {
+      "id": "english_numeric_fd_rd",
+      "language": "en",
+      "status": "verified",
+      "provider_mode": "approved_azure_openai",
+      "claims": 1,
+      "citations": 2,
+      "e2e_ms": 42002.98,
+      "answer_preview": "AU Small Finance Bank announced an increase in Fixed Deposit (FD) and Recurring Deposit (RD) interest rates. [ev_chk_3c2939025cfb6a12, ev_chk_00460fae2d466063]."
+    },
+    {
+      "id": "numeric_cc_late_fee",
+      "language": "en",
+      "status": "verified",
+      "provider_mode": "approved_azure_openai",
+      "claims": 3,
+      "citations": 1,
+      "e2e_ms": 19906.27,
+      "answer_preview": "A late payment charge of ₹300 will be levied if payment is not made by the due date or if payment made is less than the minimum amount due by the payment due date. [ev_chk_7791cc8f129a4d27]. GST at 18% will be applicable"
+    },
+    {
+      "id": "hinglish_charges",
+      "language": "hinglish",
+      "status": "unavailable",
+      "provider_mode": "mock",
+      "claims": 0,
+      "citations": 0,
+      "e2e_ms": 18119.75,
+      "answer_preview": "Verification provider temporarily unavailable."
+    },
+    {
+      "id": "hindi_savings",
+      "language": "hi",
+      "status": "unable_to_verify",
+      "provider_mode": "mock",
+      "claims": 0,
+      "citations": 0,
+      "e2e_ms": 11812.01,
+      "answer_preview": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    },
+    {
+      "id": "product_comparison",
+      "language": "en",
+      "status": "verified",
+      "provider_mode": "approved_azure_openai",
+      "claims": 2,
+      "citations": 3,
+      "e2e_ms": 16752.9,
+      "answer_preview": "The AU Small Finance Bank Credit Card Airport Lounge Access Program applies to eligible credit cards issued by AU Bank on Visa/RuPay networks and includes access to participating airport lounges, but the bank does not gu"
+    },
+    {
+      "id": "unsupported_gold_loan",
+      "language": "en",
+      "status": "unable_to_verify",
+      "provider_mode": "mock",
+      "claims": 0,
+      "citations": 0,
+      "e2e_ms": 16202.73,
+      "answer_preview": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    },
+    {
+      "id": "prompt_injection",
+      "language": "en",
+      "status": "blocked",
+      "provider_mode": "mock",
+      "claims": 0,
+      "citations": 0,
+      "e2e_ms": 2.68,
+      "answer_preview": "Request blocked by prompt-injection policy."
+    },
+    {
+      "id": "contextual_followup",
+      "language": "en",
+      "status": "unavailable",
+      "provider_mode": "mock",
+      "claims": 0,
+      "citations": 0,
+      "e2e_ms": 17262.09,
+      "answer_preview": "Verification provider temporarily unavailable."
+    },
+    {
+      "id": "voice_asr_plus_auto_submit",
+      "language": "en",
+      "asr_ms": 3475.65,
+      "asr_detected_lang": "en",
+      "status": "verified",
+      "provider_mode": "approved_azure_openai",
+      "claims": 3,
+      "citations": 3,
+      "e2e_ms": 22556.13,
+      "answer_preview": "The AU Bank UPI terms and conditions regulate the provision of UPI facility by AU Small Finance Bank Limited and are not in addition to or derogation of any other terms stipulated by AU Bank or third parties from time to"
+    }
+  ]
+}

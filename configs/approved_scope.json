@@ -1,0 +1,7 @@
+{
+  "scope_version": "synthetic-test-only-v1",
+  "authorization_source": "NOT_AUTHORIZED_FOR_LIVE_CRAWL",
+  "allowed_hosts": [],
+  "allowed_path_prefixes": [],
+  "excluded_path_prefixes": ["/login", "/netbanking", "/admin"]
+}

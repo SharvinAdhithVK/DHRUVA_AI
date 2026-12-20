@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Local runtime data, audio, models, databases, vector stores, snapshots
+data/
+backups/
+*.zip
+*.db
+*.sqlite3
+*.onnx
+*.pt
+*.bin
+*.safetensors
+*.wav
+*.mp3
+*.webm
+*.ogg
+*.log
+evaluation/results/ui_screenshots/
+eval/results/*.json
+eval/results/*.jsonl
+!eval/results/.gitkeep

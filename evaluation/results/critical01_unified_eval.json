@@ -1,0 +1,118 @@
+{
+  "config": {
+    "MODEL_ID": "llama3.2:latest",
+    "CPU_NUM_THREADS": 8,
+    "APP_ENV": "dev"
+  },
+  "release_id": "rel_au_20261219_181553_57db4f",
+  "local_backend": [
+    {
+      "id": "msme_policy",
+      "status": "verified",
+      "claims": 3,
+      "citations": 2,
+      "citation_urls": [
+        "https://www.au.bank.in/notice-board-language/extract-of-policy-on-financing-and-rehabilitation-to-micro,-small-and-medium-enterprises-(msme)/English.pdf",
+        "https://www.au.bank.in/notice-board-language/extract-of-policy-on-financing-and-rehabilitation-to-micro,-small-and-medium-enterprises-(msme)/English.pdf"
+      ],
+      "latency_ms": 120218.54,
+      "answer": "AU Small Finance Bank follows the Micro, Small and Medium Enterprises Development Act, 2006, while dealing with Micro, Small and Medium Enterprises. [ev_chk_ac626518a5e70ec0]. AU Small Finance Bank has constituted a designated official and "
+    },
+    {
+      "id": "upi_qr_mitc",
+      "status": "verified",
+      "claims": 1,
+      "citations": 1,
+      "citation_urls": [
+        "https://www.au.bank.in/terms-and-conditions/mitc-for-upi-qr-mitc-for-upi-qr.pdf"
+      ],
+      "latency_ms": 40573.0,
+      "answer": "You are required to adhere that all registration information submitted is accurate and truthful, and maintain the accuracy of such information. [ev_chk_2bab213ce85b2cbe]."
+    },
+    {
+      "id": "cc_mitc_charges",
+      "status": "verified",
+      "claims": 3,
+      "citations": 3,
+      "citation_urls": [
+        "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf",
+        "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf",
+        "https://www.au.bank.in/terms-and-conditions/mitc-for-upi-qr-mitc-for-upi-qr.pdf"
+      ],
+      "latency_ms": 48889.65,
+      "answer": "Late payment charges will be levied on outstanding amount after the due date, and not on the total amount due. ₹ 300 will be levied on 5th May 2024. [ev_chk_7791cc8f129a4d27]. Late payment charges will be calculated on outstanding of INR 25"
+    },
+    {
+      "id": "gold_loan_unsupported",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "citation_urls": [],
+      "latency_ms": 20539.69,
+      "answer": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    },
+    {
+      "id": "savings_open_ayo",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "citation_urls": [],
+      "latency_ms": 27934.77,
+      "answer": "The currently indexed AU Bank documents do not include step-by-step account opening instructions or a complete document checklist. Please visit the official AU Small Finance Bank website for current savings account opening steps and KYC req"
+    }
+  ],
+  "remote_worker": [
+    {
+      "id": "msme_policy",
+      "status": "verified",
+      "claims": 1,
+      "citations": 1,
+      "citation_urls": [
+        "https://www.au.bank.in/notice-board-language/extract-of-policy-on-financing-and-rehabilitation-to-micro,-small-and-medium-enterprises-(msme)/English.pdf"
+      ],
+      "latency_ms": 44548.03,
+      "answer": "AU Small Finance Bank has constituted designated official and Committee for Stressed Micro, Small and Medium Enterprises (CSMSME) to provide reasonable access to all eligible Micro, Small and Medium enterprises which have accounts having li"
+    },
+    {
+      "id": "upi_qr_mitc",
+      "status": "verified",
+      "claims": 1,
+      "citations": 1,
+      "citation_urls": [
+        "https://www.au.bank.in/terms-and-conditions/mitc-for-upi-qr-mitc-for-upi-qr.pdf"
+      ],
+      "latency_ms": 32360.06,
+      "answer": "You are required to adhere that all registration information submitted is accurate and truthful, and maintain the accuracy of such information. [ev_chk_2bab213ce85b2cbe]."
+    },
+    {
+      "id": "cc_mitc_charges",
+      "status": "verified",
+      "claims": 1,
+      "citations": 2,
+      "citation_urls": [
+        "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf",
+        "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf"
+      ],
+      "latency_ms": 67593.91,
+      "answer": "Late payment charges will be levied on outstanding amount after the due date, and not on the total amount due. ₹ 300 will be levied on 5th May 2024. GST @18% of late payment charges will be applicable on late payment charges. [ev_chk_7791cc"
+    },
+    {
+      "id": "gold_loan_unsupported",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "citation_urls": [],
+      "latency_ms": 28594.58,
+      "answer": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    },
+    {
+      "id": "savings_open_ayo",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "citation_urls": [],
+      "latency_ms": 54371.23,
+      "answer": "The currently indexed AU Bank documents do not include step-by-step account opening instructions or a complete document checklist. Please visit the official AU Small Finance Bank website for current savings account opening steps and KYC req"
+    }
+  ]
+}

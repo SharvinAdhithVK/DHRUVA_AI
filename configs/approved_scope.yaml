@@ -1,0 +1,100 @@
+# DHRUVA AI Proposed Crawl Scope (HB §06)
+# STATUS: PENDING USER APPROVAL & CLOUDFLARE WAF CLEARANCE
+# DO NOT run live crawls until explicit organizer/user authorization is confirmed.
+
+scope_version: "au-bank-in-proposed-v1"
+authorization_date: ""
+authorization_source: "PENDING_USER_APPROVAL_AND_CLOUDFLARE_WHITELIST"
+notes: >
+  Primary domain migrated from aubank.in to www.au.bank.in.
+  robots.txt (HTTP 200) lists sitemap-index.xml, sitemap.xml, and blog-sitemap.xml.
+  sitemap.xml returned HTTP 403 (Cloudflare Turnstile/JS challenge); requires organizer
+  offline corpus export or allowlisted crawler access before live ingestion.
+
+approved_sitemaps:
+  - "https://www.au.bank.in/sitemap-index.xml"
+  - "https://www.au.bank.in/sitemap.xml"
+  - "https://www.au.bank.in/blog-sitemap.xml"
+
+allowed_hosts:
+  - "www.au.bank.in"
+
+allowed_path_prefixes:
+  - "/personal-banking"
+  - "/business-banking"
+  - "/cards"
+  - "/loans"
+  - "/deposits"
+  - "/accounts"
+  - "/interest-rates"
+  - "/schedule-of-charges"
+  - "/faq"
+  - "/terms-and-conditions"
+  - "/regulatory-disclosures"
+  - "/contact-us"
+  - "/support"
+
+excluded_path_prefixes:
+  - "/login"
+  - "/netbanking"
+  - "/au0101"
+  - "/apply"
+  - "/api"
+  - "/admin"
+  - "/payment"
+  - "/career"
+
+significant_query_params:
+  - "variant"
+  - "product"
+  - "lang"
+
+approved_urls:
+  - "https://www.au.bank.in/Basic-Savings-Bank-Deposit-Account-1stjan25-Basic-Savings-Bank-Deposit-Account-1stjan25.pdf"
+  - "https://www.au.bank.in/abhi-savings-account-1stmay25-abhi-savings-account-1stmay25.pdf"
+  - "https://www.au.bank.in/aarambh-savings-account-1stmay25-aarambh-savings-account-1stmay25.pdf"
+  - "https://www.au.bank.in/au-platinum-world-program-tnc-au-platinum-world-program-tnc.pdf"
+  - "https://www.au.bank.in/AU_ABHI-T_C-AU-Abhi-T-C.pdf"
+  - "https://www.au.bank.in/au-swadesh-current-account-soc-au-swadesh-current-account-soc.pdf"
+  - "https://www.au.bank.in/SOC_Shubh%20Shuruaat_AU%20Samriddhi_new_PDF_30-Current%20Account_Samriddhi_Shubh%20Shuruaat_V5.pdf"
+  - "https://www.au.bank.in/content-fragmnets/pdf/service-fees/current-account/Fixed-Deposit-Overdraft-Account.pdf"
+  - "https://www.au.bank.in/content-fragmnets/pdf/service-fees/current-account/fixed-deposit-overdraft-soc-fixed-deposit-overdraft-soc.pdf"
+  - "https://www.au.bank.in/pdfs/press-release/2026/Press-Note_AU-Small-Finance-Bank-raises-FD-and-RD-interest-rates.pdf"
+  - "https://www.au.bank.in/pdfs/press-release/2026/Press-Release_AU-Small-Finance-Bank-Increases-Deposit-Rates.pdf"
+  - "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf"
+  - "https://www.au.bank.in/as/credit-cards/credit-card-member-agreement.pdf"
+  - "https://www.au.bank.in/as/pdf/au-spont-credit-card/au-small-finance-bank-cc-airport-lounge-terms-conditions.pdf"
+  - "https://www.au.bank.in/List_of_Lounge-pdf-List_of_Lounges-for-Royale-Signature-Card.pdf"
+  - "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf"
+  - "https://www.au.bank.in/Schedule_of_Charges_home_loan-Home-Loan.pdf"
+  - "https://www.au.bank.in/Schedule_of_Charges_loan_gold_loan_new-SOC-Gold-Loan.pdf"
+  - "https://www.au.bank.in/Schedule_of_Charges_loan_consumer_durabable_loan-consumer-durable-loan.pdf"
+  - "https://www.au.bank.in/content-fragmnets/pdf/service-fees/loan/Schedule-of-Charges-personal-loan-Schedule-of-Charges-personal-loan.pdf"
+  - "https://www.au.bank.in/notice-board-language/extract-of-policy-on-financing-and-rehabilitation-to-micro,-small-and-medium-enterprises-(msme)/English.pdf"
+  - "https://www.au.bank.in/AU_ROYAL-AU-Royale-SOC.pdf"
+  - "https://www.au.bank.in/Schedule%20of%20Charges_new_PDF_7-SOC%20AU%20ABHI%20SAVINGS%20ACCOUNT.pdf"
+  - "https://www.au.bank.in/Schedule_of_Charges_Aarambh-Savings-Account-feb-AARAMBH_SAVINGS_ACCOUNT_digital.pdf"
+  - "https://www.au.bank.in/au-casa-service-fee-au-casa-service-fee.pdf"
+  - "https://www.au.bank.in/NRI-Royale-World-SOC-NRI-Royale-World-SOC.pdf"
+  - "https://www.au.bank.in/AU-TnC.pdf"
+  - "https://www.au.bank.in/au-royale-pdf-faq_royale.pdf"
+  - "https://www.au.bank.in/content/dam/aubank/in/en/pdf/privacy-policy/grievance-redressal-mechanism.pdf"
+  - "https://www.au.bank.in/Notice-Slider-1-9-customer-grievance-redressal-policy%20%2824%29.pdf"
+
+rate_policy:
+  max_concurrency_per_domain: 1
+  request_delay_seconds: 1.5
+  request_timeout_seconds: 15.0
+  max_retries: 2
+  max_redirects: 5
+  respect_robots_txt: true
+
+sitemap_limits:
+  max_depth: 5
+  max_xml_bytes: 10485760
+  max_urls: 10000
+
+extraction_policy:
+  allow_playwright_fallback: false
+  max_document_bytes: 15728640
+  ocr_scanned_pdfs: false

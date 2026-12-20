@@ -1,0 +1,97 @@
+{
+  "label": "baseline",
+  "cpu_threads": 4,
+  "top_n_rerank": 6,
+  "warm_p50_ms": 42630.13,
+  "warm_max_ms": 52526.12,
+  "runs": [
+    {
+      "kind": "cold",
+      "lang": "en",
+      "top_chunk_ids": [
+        "chk_7e7d57a6d9d4b53d",
+        "chk_7f5eda71f116cc9e",
+        "chk_339aa65d68cf3545"
+      ],
+      "embed_ms": 3.13,
+      "dense_ms": 166.14,
+      "bm25_ms": 2.45,
+      "rerank_ms": 44859.28,
+      "llm_ms": 14392.71,
+      "verify_ms": 60.64,
+      "total_ms": 60773.63,
+      "prompt_tokens": 425,
+      "completion_tokens": 73,
+      "verified_claims": 1,
+      "citations": 1,
+      "rss_mb": 1698.7,
+      "cpu_pct": 48.6
+    },
+    {
+      "kind": "warm_1",
+      "lang": "en",
+      "top_chunk_ids": [
+        "chk_7e7d57a6d9d4b53d",
+        "chk_7f5eda71f116cc9e",
+        "chk_339aa65d68cf3545"
+      ],
+      "embed_ms": 5.65,
+      "dense_ms": 86.96,
+      "bm25_ms": 17.32,
+      "rerank_ms": 25700.65,
+      "llm_ms": 5849.61,
+      "verify_ms": 10.21,
+      "total_ms": 31674.53,
+      "prompt_tokens": 425,
+      "completion_tokens": 73,
+      "verified_claims": 1,
+      "citations": 1,
+      "rss_mb": 1834.5,
+      "cpu_pct": 45.7
+    },
+    {
+      "kind": "warm_2",
+      "lang": "hinglish",
+      "top_chunk_ids": [
+        "chk_520f0c87eec2c36b",
+        "chk_ac18093d1b469524",
+        "chk_c5c17e65f1224c03"
+      ],
+      "embed_ms": 2.2,
+      "dense_ms": 11.3,
+      "bm25_ms": 4.0,
+      "rerank_ms": 29314.9,
+      "llm_ms": 13285.27,
+      "verify_ms": 9.2,
+      "total_ms": 42630.13,
+      "prompt_tokens": 427,
+      "completion_tokens": 72,
+      "verified_claims": 1,
+      "citations": 1,
+      "rss_mb": 1518.4,
+      "cpu_pct": 48.9
+    },
+    {
+      "kind": "warm_3",
+      "lang": "hi",
+      "top_chunk_ids": [
+        "chk_8225b640e15787b6",
+        "chk_e2ca6010254021b2",
+        "chk_520f0c87eec2c36b"
+      ],
+      "embed_ms": 6618.59,
+      "dense_ms": 96.84,
+      "bm25_ms": 7.58,
+      "rerank_ms": 29787.84,
+      "llm_ms": 15997.71,
+      "verify_ms": 12.83,
+      "total_ms": 52526.12,
+      "prompt_tokens": 433,
+      "completion_tokens": 90,
+      "verified_claims": 1,
+      "citations": 1,
+      "rss_mb": 2718.9,
+      "cpu_pct": 51.7
+    }
+  ]
+}

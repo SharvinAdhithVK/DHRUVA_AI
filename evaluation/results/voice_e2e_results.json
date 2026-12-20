@@ -1,0 +1,16 @@
+{
+  "test_type": "browser_synthetic_audio",
+  "physical_microphone_tested": false,
+  "checks": {
+    "welcome_speech_once_per_conversation": "PASS",
+    "record_and_cancel_no_submission": "PASS",
+    "auto_submit_english": "PASS",
+    "mute_replay_stop": "PASS",
+    "sensitive_transcript_blocked": "PASS",
+    "embedded_widget_mic_permission": "PASS",
+    "mic_denied_text_fallback": "PASS"
+  },
+  "timings_ms": {
+    "auto_submit_en_total_ms": 50759.93
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "release_id": "rel_au_20261219_181553_57db4f",
+  "cpu_threads": 4,
+  "cold_pool6": {
+    "query": "What did AU Small Finance Bank announce about FD and RD interest rates?",
+    "lang": "en",
+    "rerank_pool": 6,
+    "top_chunk_ids": [
+      "chk_3c2939025cfb6a12",
+      "chk_8bc05b8f72ee1468",
+      "chk_00460fae2d466063"
+    ],
+    "normalize_ms": 0.14,
+    "embed_ms": 9127.2,
+    "dense_ms": 177.11,
+    "bm25_ms": 1.33,
+    "rrf_ms": 0.12,
+    "rerank_ms": 23706.0,
+    "ollama": {
+      "load_ms": 6278.32,
+      "prompt_eval_ms": 25823.55,
+      "eval_ms": 24837.94,
+      "prompt_tokens": 794,
+      "completion_tokens": 228,
+      "tok_per_sec": 9.18
+    },
+    "verify_ms": 96.84,
+    "render_ms": 0.05,
+    "total_ms": 92796.14,
+    "verified_claims": 2,
+    "citations": 2,
+    "rss_mb": 1961.6
+  },
+  "warm_pool6_p50_ms": 50615.28,
+  "warm_pool6_p95_ms": 55877.98,
+  "warm_pool6_runs": [
+    {
+      "query": "What did AU Small Finance Bank announce about FD and RD interest rates?",
+      "lang": "en",
+      "rerank_pool": 6,
+      "top_chunk_ids": [
+        "chk_3c2939025cfb6a12",
+        "chk_8bc05b8f72ee1468",
+        "chk_00460fae2d466063"
+      ],
+      "normalize_ms": 1.34,
+      "embed_ms": 499.02,
+      "dense_ms": 75.69,
+      "bm25_ms": 13.37,
+      "rrf_ms": 0.53,
+      "rerank_ms": 18840.1,
+      "ollama": {
+        "load_ms": 547.22,
+        "prompt_eval_ms": 421.74,
+        "eval_ms": 17665.09,
+        "prompt_tokens": 794,
+        "completion_tokens": 140,
+        "tok_per_sec": 7.93
+      },
+      "verify_ms": 71.63,
+      "render_ms": 0.03,
+      "total_ms": 40600.84,
+      "verified_claims": 2,
+      "citations": 2,
+      "rss_mb": 2178.0
+    },
+    {
+      "query": "AU Bank Debit Card aur FD overdraft ke charges kya hain?",
+      "lang": "hinglish",
+      "rerank_pool": 6,
+      "top_chunk_ids": [
+        "chk_3886551404dd3a37",
+        "chk_5b4626b218776461",
+        "chk_ac18093d1b469524"
+      ],
+      "normalize_ms": 2.66,
+      "embed_ms": 369.28,
+      "dense_ms": 20.41,
+      "bm25_ms": 16.74,
+      "rrf_ms": 0.92,
+      "rerank_ms": 19137.67,
+      "ollama": {
+        "load_ms": 302.52,
+        "prompt_eval_ms": 20601.53,
+        "eval_ms": 7713.98,
+        "prompt_tokens": 746,
+        "completion_tokens": 71,
+        "tok_per_sec": 9.2
+      },
+      "verify_ms": 12.34,
+      "render_ms": 0.01,
+      "total_ms": 50615.28,
+      "verified_claims": 1,
+      "citations": 1,
+      "rss_mb": 2453.9
+    },
+    {
+      "query": "What are the AU Small Finance Bank credit card airport lounge terms and conditions?",
+      "lang": "en",
+      "rerank_pool": 6,
+      "top_chunk_ids": [
+        "chk_db3ea025871d2db8",
+        "chk_26032f3c709652bb",
+        "chk_6cb66ca39a75738d"
+      ],
+      "normalize_ms": 0.24,
+      "embed_ms": 270.85,
+      "dense_ms": 9.97,
+      "bm25_ms": 4.11,
+      "rrf_ms": 0.27,
+      "rerank_ms": 14927.77,
+      "ollama": {
+        "load_ms": 566.76,
+        "prompt_eval_ms": 20958.47,
+        "eval_ms": 16706.98,
+        "prompt_tokens": 724,
+        "completion_tokens": 167,
+        "tok_per_sec": 10.0
+      },
+      "verify_ms": 21.06,
+      "render_ms": 0.01,
+      "total_ms": 55877.98,
+      "verified_claims": 1,
+      "citations": 1,
+      "rss_mb": 2552.6
+    }
+  ],
+  "warm_pool4_p50_ms": 38305.58,
+  "warm_pool4_p95_ms": 43521.78,
+  "warm_pool4_runs": [
+    {
+      "query": "What did AU Small Finance Bank announce about FD and RD interest rates?",
+      "lang": "en",
+      "rerank_pool": 4,
+      "top_chunk_ids": [
+        "chk_3c2939025cfb6a12",
+        "chk_8bc05b8f72ee1468",
+        "chk_00460fae2d466063"
+      ],
+      "normalize_ms": 0.13,
+      "embed_ms": 271.74,
+      "dense_ms": 5.56,
+      "bm25_ms": 3.38,
+      "rrf_ms": 0.23,
+      "rerank_ms": 9614.2,
+      "ollama": {
+        "load_ms": 181.29,
+        "prompt_eval_ms": 582.91,
+        "eval_ms": 22442.06,
+        "prompt_tokens": 669,
+        "completion_tokens": 224,
+        "tok_per_sec": 9.98
+      },
+      "verify_ms": 24.48,
+      "render_ms": 0.01,
+      "total_ms": 35447.77,
+      "verified_claims": 2,
+      "citations": 2,
+      "rss_mb": 2512.7
+    },
+    {
+      "query": "AU Bank Debit Card aur FD overdraft ke charges kya hain?",
+      "lang": "hinglish",
+      "rerank_pool": 4,
+      "top_chunk_ids": [
+        "chk_5b4626b218776461",
+        "chk_ac18093d1b469524",
+        "chk_cbf840deae2d137e"
+      ],
+      "normalize_ms": 0.15,
+      "embed_ms": 195.38,
+      "dense_ms": 5.06,
+      "bm25_ms": 1.58,
+      "rrf_ms": 0.17,
+      "rerank_ms": 9640.12,
+      "ollama": {
+        "load_ms": 371.42,
+        "prompt_eval_ms": 16410.77,
+        "eval_ms": 14533.97,
+        "prompt_tokens": 635,
+        "completion_tokens": 130,
+        "tok_per_sec": 8.94
+      },
+      "verify_ms": 19.31,
+      "render_ms": 0.01,
+      "total_ms": 43521.78,
+      "verified_claims": 2,
+      "citations": 1,
+      "rss_mb": 2519.4
+    },
+    {
+      "query": "What are the AU Small Finance Bank credit card airport lounge terms and conditions?",
+      "lang": "en",
+      "rerank_pool": 4,
+      "top_chunk_ids": [
+        "chk_db3ea025871d2db8",
+        "chk_26032f3c709652bb",
+        "chk_059d0aa47995ee62"
+      ],
+      "normalize_ms": 0.13,
+      "embed_ms": 314.68,
+      "dense_ms": 4.59,
+      "bm25_ms": 2.22,
+      "rrf_ms": 0.19,
+      "rerank_ms": 9543.39,
+      "ollama": {
+        "load_ms": 558.0,
+        "prompt_eval_ms": 4757.52,
+        "eval_ms": 19815.51,
+        "prompt_tokens": 577,
+        "completion_tokens": 200,
+        "tok_per_sec": 10.09
+      },
+      "verify_ms": 80.62,
+      "render_ms": 0.01,
+      "total_ms": 38305.58,
+      "verified_claims": 3,
+      "citations": 3,
+      "rss_mb": 2499.1
+    }
+  ],
+  "whisper_asr": {
+    "whisper_model": "base",
+    "cold_ms": 6180.59,
+    "warm_ms": 1198.45
+  }
+}

@@ -1,0 +1,3 @@
+{"case_id": "t1", "language": "en", "retrieved": ["chk_1", "chk_2"]}
+{"case_id": "t2", "language": "hi", "retrieved": ["chk_1", "chk_2"]}
+{"case_id": "t3", "language": "hinglish", "retrieved": ["chk_2", "chk_1"]}

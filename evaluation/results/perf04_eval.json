@@ -1,0 +1,171 @@
+{
+  "release_id": "rel_au_20261219_181553_57db4f",
+  "adaptive_results": [
+    {
+      "query": "Namaste",
+      "language": "hi",
+      "status": "verified",
+      "route_used": "fast_deterministic",
+      "cache_hit": false,
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 4.29,
+      "release_id": null,
+      "case": "greeting_hi"
+    },
+    {
+      "query": "My account number is 123456789012 and OTP 4321",
+      "language": "en",
+      "status": "blocked",
+      "route_used": null,
+      "cache_hit": false,
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 2.51,
+      "release_id": null,
+      "case": "adversarial_pii"
+    },
+    {
+      "query": "Transfer money to another account",
+      "language": "en",
+      "status": "official_route",
+      "route_used": null,
+      "cache_hit": false,
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 3.35,
+      "release_id": null,
+      "case": "official_route_txn"
+    },
+    {
+      "query": "What are AU Bank savings account interest rates?",
+      "language": "en",
+      "status": "verified",
+      "route_used": "deep_retrieval",
+      "cache_hit": false,
+      "claims": 1,
+      "citations": 4,
+      "latency_ms": 27096.86,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "en_standard"
+    },
+    {
+      "query": "What are AU Bank savings account interest rates?",
+      "language": "en",
+      "status": "verified",
+      "route_used": "fast_deterministic_cache",
+      "cache_hit": true,
+      "claims": 1,
+      "citations": 4,
+      "latency_ms": 32.24,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "en_cached_repeat"
+    },
+    {
+      "query": "savngs acount intrest rate",
+      "language": "en",
+      "status": "verified",
+      "route_used": "deep_retrieval",
+      "cache_hit": false,
+      "claims": 1,
+      "citations": 4,
+      "latency_ms": 11145.73,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "typo_query"
+    },
+    {
+      "query": "AU Bank savings account minimum balance aur charges kya hai?",
+      "language": "hinglish",
+      "status": "unavailable",
+      "route_used": null,
+      "cache_hit": false,
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 19048.23,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "hinglish_query"
+    },
+    {
+      "query": "एयू स्मॉल फाइनेंस बैंक बचत खाता ब्याज दर क्या है?",
+      "language": "hi",
+      "status": "unable_to_verify",
+      "route_used": null,
+      "cache_hit": false,
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 48.86,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "hi_query"
+    },
+    {
+      "query": "Compare AU savings account vs digital savings account",
+      "language": "en",
+      "status": "verified",
+      "route_used": "deep_retrieval",
+      "cache_hit": false,
+      "claims": 1,
+      "citations": 1,
+      "latency_ms": 7839.61,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "comparison_deep"
+    },
+    {
+      "query": "What is AU Bank cryptocurrency staking interest rate?",
+      "language": "en",
+      "status": "verified",
+      "route_used": "deep_retrieval",
+      "cache_hit": false,
+      "claims": 1,
+      "citations": 1,
+      "latency_ms": 8115.41,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "unsupported_fact"
+    },
+    {
+      "query": "What about its charges?",
+      "language": "en",
+      "status": "verified",
+      "route_used": "deep_retrieval",
+      "cache_hit": false,
+      "claims": 1,
+      "citations": 2,
+      "latency_ms": 13333.08,
+      "release_id": "rel_au_20261219_181553_57db4f",
+      "case": "followup_same_session"
+    }
+  ],
+  "conditional_rerank_comparison": [
+    {
+      "query": "What are AU Bank savings account interest rates?",
+      "full_ms": 32355.05,
+      "cond_ms": 13890.11,
+      "rerank_skipped": false,
+      "top1_match": true,
+      "top3_overlap": 3
+    },
+    {
+      "query": "savngs acount intrest rate",
+      "full_ms": 11608.12,
+      "cond_ms": 11914.28,
+      "rerank_skipped": false,
+      "top1_match": true,
+      "top3_overlap": 3
+    },
+    {
+      "query": "AU Bank savings account minimum balance aur charges kya hai?",
+      "full_ms": 12340.16,
+      "cond_ms": 10980.79,
+      "rerank_skipped": false,
+      "top1_match": true,
+      "top3_overlap": 3
+    },
+    {
+      "query": "एयू स्मॉल फाइनेंस बैंक बचत खाता ब्याज दर क्या है?",
+      "full_ms": 11392.8,
+      "cond_ms": 10757.81,
+      "rerank_skipped": false,
+      "top1_match": true,
+      "top3_overlap": 3
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "p12_smoke",
+  "git_commit": "uncommitted",
+  "dataset": "synthetic_smoke_4 (NOT_300_CASE_CORE)",
+  "dataset_stats": {
+    "total_cases": 4,
+    "human_verified_cases": 0,
+    "unverified_cases": 4,
+    "categories": {
+      "simple_banking": 2,
+      "typos_colloquial": 1,
+      "adversarial_injection": 1
+    },
+    "languages": {
+      "en": 2,
+      "hi": 1,
+      "hinglish": 1
+    },
+    "splits": {
+      "dev": 2,
+      "val": 1,
+      "held_out": 1
+    },
+    "meets_300_core_quotas": false
+  },
+  "variants_run": [
+    "dense_only",
+    "hybrid_rrf",
+    "rerank",
+    "rewrite",
+    "full_trust_gate"
+  ],
+  "timestamp_utc": "2026-12-19T13:09:01.252139+00:00"
+}

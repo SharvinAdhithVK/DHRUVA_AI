@@ -1,0 +1,146 @@
+{
+  "cases": [
+    {
+      "id": "q1_exact_failing",
+      "query": "Hi, how can I create a new savings bank account in AU bank? Could you please walk me through the procedure?",
+      "language": "en",
+      "status": "official_route",
+      "answer": "The currently indexed AU Bank documents do not include step-by-step account opening instructions or a complete document checklist. Please visit the official AU Small Finance Bank website for current savings account opening steps and KYC requirements.",
+      "claims_count": 0,
+      "citations_count": 0,
+      "citation_urls": [],
+      "official_route": "https://www.au.bank.in/",
+      "echo_detected": false,
+      "latency_ms": 40853.34
+    },
+    {
+      "id": "q2_online_savings",
+      "query": "How can I open a savings account online?",
+      "language": "en",
+      "status": "official_route",
+      "answer": "The currently indexed AU Bank documents do not include step-by-step account opening instructions or a complete document checklist. Please visit the official AU Small Finance Bank website for current savings account opening steps and KYC requirements.",
+      "claims_count": 0,
+      "citations_count": 0,
+      "citation_urls": [],
+      "official_route": "https://www.au.bank.in/",
+      "echo_detected": false,
+      "latency_ms": 8423.58
+    },
+    {
+      "id": "q3_documents",
+      "query": "What documents do I need to open a bank account?",
+      "language": "en",
+      "status": "official_route",
+      "answer": "The currently indexed AU Bank documents do not include step-by-step account opening instructions or a complete document checklist. Please visit the official AU Small Finance Bank website for current savings account opening steps and KYC requirements.",
+      "claims_count": 0,
+      "citations_count": 0,
+      "citation_urls": [],
+      "official_route": "https://www.au.bank.in/",
+      "echo_detected": false,
+      "latency_ms": 8272.34
+    },
+    {
+      "id": "q4_hinglish_savings",
+      "query": "AU Bank mein savings account kaise khol sakta hoon?",
+      "language": "hinglish",
+      "status": "official_route",
+      "answer": "Current approved documents mein savings account open karne ke step-by-step steps ya complete documents list available nahi hai. Kripya official AU Small Finance Bank website par account opening details check karein.",
+      "claims_count": 0,
+      "citations_count": 0,
+      "citation_urls": [],
+      "official_route": "https://www.au.bank.in/",
+      "echo_detected": false,
+      "latency_ms": 8719.38
+    },
+    {
+      "id": "q5_hindi_savings",
+      "query": "एयू बैंक में बचत खाता कैसे खोल सकते हैं?",
+      "language": "hi",
+      "status": "official_route",
+      "answer": "वर्तमान स्वीकृत दस्तावेज़ों में बचत खाता खोलने के चरण-दर-चरण निर्देश या आवश्यक दस्तावेज़ों की पूरी सूची उपलब्ध नहीं है। कृपया आधिकारिक AU स्मॉल फाइनेंस बैंक वेबसाइट पर जाकर खाता खोलने की प्रक्रिया और दस्तावेज़ देखें।",
+      "claims_count": 0,
+      "citations_count": 0,
+      "citation_urls": [],
+      "official_route": "https://www.au.bank.in/",
+      "echo_detected": false,
+      "latency_ms": 6712.37
+    },
+    {
+      "id": "q6_debit_charges",
+      "query": "What are the charges associated with a debit card?",
+      "language": "en",
+      "status": "verified",
+      "answer": "The AU ivy Debit Card, AU Eternity Debit Card, and AU Eternity Business Debit Card have no annual fee or renewal fee but have a replacement/reissuance charge of Rs. 200 plus applicable taxes. [ev_chk_ac18093d1b469524]. The AU Royale Debit Card has an annual fee of Rs. 1399 plus applicable taxes. [ev_chk_ac18093d1b469524]. Annual fees for debit cards will be debited to the linked account on application or renewal at the bank's prevailing rate and are non-refundable. [ev_chk_f29a6163d25b96d1].",
+      "claims_count": 3,
+      "citations_count": 2,
+      "citation_urls": [
+        "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+        "https://www.au.bank.in/terms-and-conditions/general_tc_latest-general-terms-conditions.pdf"
+      ],
+      "official_route": null,
+      "echo_detected": false,
+      "latency_ms": 9868.59
+    },
+    {
+      "id": "q9_followup_debit",
+      "query": "What are its replacement charges?",
+      "language": "en",
+      "status": "verified",
+      "answer": "Replacement/Reissuance Charges for Debit Cards are Rs. 200 plus applicable taxes. [ev_chk_ac18093d1b469524].",
+      "claims_count": 1,
+      "citations_count": 1,
+      "citation_urls": [
+        "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf"
+      ],
+      "official_route": null,
+      "echo_detected": false,
+      "latency_ms": 23019.81
+    },
+    {
+      "id": "q7_fd_overdraft",
+      "query": "Explain the fixed deposit overdraft facility.",
+      "language": "en",
+      "status": "verified",
+      "answer": "AU Small Finance Bank can provide the facility to link an existing fixed deposit to the Cardmember’s Credit Card account, converting the fixed deposit into an auto-renewal, reinvest mode with immediate effect. [ev_chk_e7b0dfd435b72bc0].",
+      "claims_count": 1,
+      "citations_count": 1,
+      "citation_urls": [
+        "https://www.au.bank.in/as/credit-cards/credit-card-member-agreement.pdf"
+      ],
+      "official_route": null,
+      "echo_detected": false,
+      "latency_ms": 21306.98
+    },
+    {
+      "id": "q8_compare",
+      "query": "Compare AU Bank credit card late payment charges and debit card annual fees.",
+      "language": "en",
+      "status": "verified",
+      "answer": "AU Bank credit cards incur late payment charges of 15% on the total amount due, with a minimum of Rs. 10 and a maximum of Rs. 1300, plus 18% GST on the late payment charges. [ev_chk_7791cc8f129a4d27]. AU Bank debit card annual fees vary by card type: AU Royale Debit Card charges Rs. 1399 plus applicable tax annually, while AU ivy Debit Card, AU Eternity Debit Card, and AU Eternity Business Debit Card have no annual fee but a replacement fee of Rs. 200 plus applicable taxes. [ev_chk_ac18093d1b469524].",
+      "claims_count": 2,
+      "citations_count": 2,
+      "citation_urls": [
+        "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf",
+        "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf"
+      ],
+      "official_route": null,
+      "echo_detected": false,
+      "latency_ms": 12285.53
+    },
+    {
+      "id": "q10_absent_gold",
+      "query": "What is AU Bank's 2026 Gold Loan interest rate?",
+      "language": "en",
+      "status": "unable_to_verify",
+      "answer": "The currently indexed AU Bank documents do not contain verified details to answer this question.",
+      "claims_count": 0,
+      "citations_count": 0,
+      "citation_urls": [],
+      "official_route": null,
+      "echo_detected": false,
+      "latency_ms": 40387.49
+    }
+  ],
+  "worker_q1_verified": 0,
+  "worker_q1_rejected": []
+}

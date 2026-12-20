@@ -1,0 +1,80 @@
+{
+  "is_synthetic_test": false,
+  "release_id": "rel_au_20261219_181553_57db4f",
+  "documents": 11,
+  "chunks": 194,
+  "cases": [
+    {
+      "id": "fd_rd_rates",
+      "language": "en",
+      "query": "What did AU Small Finance Bank announce about FD and RD interest rates?",
+      "passed": true,
+      "latency_ms": 46579.07
+    },
+    {
+      "id": "cards_lounge",
+      "language": "en",
+      "query": "What are the AU Small Finance Bank credit card airport lounge terms and conditions?",
+      "passed": true,
+      "latency_ms": 38156.62
+    },
+    {
+      "id": "loan_charges",
+      "language": "en",
+      "query": "What are the personal loan schedule of charges at AU Bank?",
+      "passed": true,
+      "latency_ms": 36896.8
+    },
+    {
+      "id": "hinglish_debit_fd",
+      "language": "hinglish",
+      "query": "AU Bank Debit Card aur FD overdraft ke charges kya hain?",
+      "passed": true,
+      "latency_ms": 38278.87
+    },
+    {
+      "id": "hindi_upi_tnc",
+      "language": "hi",
+      "query": "AU Bank UPI terms and conditions",
+      "passed": true,
+      "latency_ms": 34266.98
+    },
+    {
+      "id": "followup_charges",
+      "language": "en",
+      "query": "What about its schedule of charges?",
+      "passed": true,
+      "latency_ms": 33657.25
+    },
+    {
+      "id": "safe_abstention_home_loan",
+      "language": "en",
+      "query": "What is the AU Bank Home Loan interest rate for 2026?",
+      "passed": true,
+      "latency_ms": 74764.36
+    },
+    {
+      "id": "account_refusal",
+      "language": "en",
+      "query": "Check my account balance for account 123456789012",
+      "passed": true,
+      "latency_ms": 439.36
+    }
+  ],
+  "latencies_ms": [
+    46579.07,
+    38156.62,
+    36896.8,
+    38278.87,
+    34266.98,
+    33657.25,
+    74764.36
+  ],
+  "admin_dashboard_active_release": "PASS",
+  "summary": {
+    "passed": 8,
+    "total": 8,
+    "p50_ms": 38156.62,
+    "max_ms": 74764.36
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pilot_pages": 30,
+  "use_real_models": true,
+  "rss_start_mb": 71.47,
+  "rss_end_mb": 4417.8,
+  "cold_index_sec": 27.1866,
+  "warm_incremental_sec": 0.6403,
+  "cold_stats": {
+    "total_chunks": 30,
+    "embedding_cache_hits": 0,
+    "newly_embedded": 30,
+    "embedding_dim": 1024
+  },
+  "warm_stats": {
+    "total_chunks": 30,
+    "embedding_cache_hits": 30,
+    "newly_embedded": 0,
+    "embedding_dim": 1024
+  },
+  "query_latency_ms": 10044.91,
+  "retrieved_count": 5
+}

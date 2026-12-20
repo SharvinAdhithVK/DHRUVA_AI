@@ -1,0 +1,39 @@
+{
+  "en_open_cold": {
+    "status": "verified",
+    "claims": 3,
+    "cits": 1,
+    "ms": 46332.98
+  },
+  "en_cache_warm": {
+    "status": "verified",
+    "cache_hit": false,
+    "ms": 11422.95
+  },
+  "hi_open_warm": {
+    "status": "verified",
+    "claims": 3,
+    "cits": 1,
+    "ms": 12926.27
+  },
+  "hg_open_warm": {
+    "status": "verified",
+    "claims": 1,
+    "cits": 1,
+    "ms": 13518.81
+  },
+  "sec_inj": "blocked",
+  "sec_pii": "unable_to_verify",
+  "absent_gold": "unable_to_verify",
+  "conc_2_wall_ms": 23705.29,
+  "conc_s1": {
+    "status": "verified",
+    "claims": 2,
+    "ms": 12920.68
+  },
+  "conc_s2": {
+    "status": "verified",
+    "claims": 1,
+    "ms": 23682.69
+  }
+}

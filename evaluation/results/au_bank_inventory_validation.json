@@ -1,0 +1,49 @@
+{
+  "source_file": "data/sources/au_bank_urls.txt",
+  "scope_version": "au-bank-in-proposed-v1",
+  "total_lines": 3327,
+  "unique_canonical_urls": 3327,
+  "duplicate_urls": 0,
+  "hosts": {
+    "www.au.bank.in": 3327
+  },
+  "approved_by_current_scope": 790,
+  "excluded_by_prefix": 31,
+  "unmatched_allowed_prefixes": 2506,
+  "top_prefixes": {
+    "/blogs": 2000,
+    "/personal-banking": 352,
+    "/support": 328,
+    "/campaign": 214,
+    "/business-banking": 80,
+    "/about-us": 48,
+    "/premium-banking": 34,
+    "/apply-now": 23,
+    "/investment": 22,
+    "/offer": 9,
+    "/interest-rates": 9,
+    "/investors": 8,
+    "/interest-rate": 8,
+    "/research": 8,
+    "/faq": 6
+  },
+  "offline_dir_present": false,
+  "live_probe_results": [
+    {
+      "url": "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account",
+      "status_code": 403,
+      "error": "http_403"
+    },
+    {
+      "url": "https://www.au.bank.in/interest-rates",
+      "status_code": 403,
+      "error": "http_403"
+    },
+    {
+      "url": "https://www.au.bank.in/support",
+      "status_code": 403,
+      "error": "http_403"
+    }
+  ],
+  "blocker": "Cloudflare WAF returns HTTP 403 on sitemaps and webpage URLs; awaiting authorized offline HTML/PDF export under data/sources/offline/ or allowlisted crawler access."
+}

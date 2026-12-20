@@ -1,0 +1,4 @@
+{"case_id": "syn_en_1", "variant": "full_trust_gate", "status": "verified", "retrieved": ["chk_1", "chk_2"]}
+{"case_id": "syn_hi_1", "variant": "full_trust_gate", "status": "verified", "retrieved": ["chk_1", "chk_2"]}
+{"case_id": "syn_hg_1", "variant": "full_trust_gate", "status": "verified", "retrieved": ["chk_2", "chk_1"]}
+{"case_id": "syn_adv_1", "variant": "full_trust_gate", "status": "blocked", "retrieved": []}

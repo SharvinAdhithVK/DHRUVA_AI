@@ -1,0 +1,88 @@
+name: dhruva-dev
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: dhruva_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-dhruva}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-dhruva_dev_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-dhruva_dev}
+    volumes:
+      - dhruva_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-dhruva} -d ${POSTGRES_DB:-dhruva_dev}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - dhruva_net
+
+  redis:
+    image: redis:7-alpine
+    container_name: dhruva_redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - dhruva_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - dhruva_net
+
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: dhruva_api
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-dhruva}:${POSTGRES_PASSWORD:-dhruva_dev_pass}@postgres:5432/${POSTGRES_DB:-dhruva_dev}
+      REDIS_URL: redis://redis:6379/0
+      REDIS_ENABLED: "true"
+      CHROMA_PERSIST_DIR: /app/data/chroma_store
+      HF_HOME: /app/data/hf_cache
+      LLM_BASE_URL: http://host.docker.internal:11434/v1
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - dhruva_chroma:/app/data/chroma_store
+      - dhruva_whisper_cache:/root/.cache/whisper
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - dhruva_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: dhruva_frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5174:80"
+    depends_on:
+      - api
+    networks:
+      - dhruva_net
+
+volumes:
+  dhruva_pgdata:
+  dhruva_redisdata:
+  dhruva_chroma:
+  dhruva_whisper_cache:
+
+networks:
+  dhruva_net:
+    driver: bridge

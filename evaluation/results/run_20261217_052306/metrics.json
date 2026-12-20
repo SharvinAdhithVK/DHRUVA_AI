@@ -1,0 +1,9 @@
+{
+  "dataset": "synthetic_smoke_3",
+  "recall_at_2": {
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+  },
+  "300_case_core_benchmark": "NOT RUN"
+}

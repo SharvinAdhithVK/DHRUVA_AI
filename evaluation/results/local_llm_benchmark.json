@@ -1,0 +1,13 @@
+{
+  "provider": "local_openai_compat",
+  "model_id": "qwen2.5:3b",
+  "real_model_integration": "ACTIVE",
+  "structured_accuracy": {
+    "numerator": 3,
+    "denominator": 3,
+    "rate": 1.0
+  },
+  "latency_p95_ms": 8954.26,
+  "rss_start_mb": 58.47,
+  "rss_end_mb": 88.6
+}

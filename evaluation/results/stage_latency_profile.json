@@ -1,0 +1,40 @@
+{
+  "cold_run": {
+    "release_id": "rel_au_20261219_181553_57db4f",
+    "chunks_in_index": 194,
+    "timings": {
+      "input_policy_ms": 0.04,
+      "query_planner_ms": 0.07,
+      "index_load_ms": 119.45,
+      "query_embed_ms": 9508.35,
+      "dense_retrieval_ms": 53.64,
+      "bm25_retrieval_ms": 1.01,
+      "rrf_fusion_ms": 0.05,
+      "rerank_ms": 31054.06,
+      "llm_generation_ms": 30331.94,
+      "claim_verification_ms": 37.48,
+      "render_privacy_ms": 0.05,
+      "total_ms": 71115.31
+    },
+    "verified_claims": 1
+  },
+  "warm_run": {
+    "release_id": "rel_au_20261219_181553_57db4f",
+    "chunks_in_index": 194,
+    "timings": {
+      "input_policy_ms": 0.14,
+      "query_planner_ms": 0.32,
+      "index_load_ms": 0.0,
+      "query_embed_ms": 26.07,
+      "dense_retrieval_ms": 16.27,
+      "bm25_retrieval_ms": 3.66,
+      "rrf_fusion_ms": 0.11,
+      "rerank_ms": 25386.17,
+      "llm_generation_ms": 6162.04,
+      "claim_verification_ms": 10.19,
+      "render_privacy_ms": 0.04,
+      "total_ms": 31612.09
+    },
+    "verified_claims": 1
+  }
+}

@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --au-purple: #42265E;
+    --au-orange: #C84418;
+    --au-purple-dark: #1F122B;
+    --au-purple-mid: #8551B8;
+    --au-lavender: #EBE2F3;
+    --au-peach: #FBE3DA;
+    --bg: #FFFFFF;
+    --panel: #F9F6FC;
+    --line: #E2D9EC;
+    --ink: #1F122B;
+    --muted: #534A60;
+    --head: "Manrope", system-ui, -apple-system, sans-serif;
+    --body: "Instrument Sans", system-ui, -apple-system, sans-serif;
+    --mono: "Spline Sans Mono", ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--body);
+    background-color: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--head);
+  }
+}
+
+.font-head {
+  font-family: var(--head);
+}
+
+.font-mono-label {
+  font-family: var(--mono);
+}
+
+@keyframes dhruva-bar {
+  0%, 100% { transform: scaleY(0.55); }
+  50% { transform: scaleY(1); }
+}
+
+.dhruva-bar {
+  animation: dhruva-bar 1.2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes dhruva-mic-pulse {
+  0%, 100% { box-shadow: 0 0 0 10px var(--au-peach); }
+  50% { box-shadow: 0 0 0 20px rgba(251, 227, 218, 0.45); }
+}
+
+.dhruva-mic-live {
+  animation: dhruva-mic-pulse 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dhruva-bar,
+  .dhruva-mic-live,
+  .animate-spin {
+    animation: none !important;
+  }
+}

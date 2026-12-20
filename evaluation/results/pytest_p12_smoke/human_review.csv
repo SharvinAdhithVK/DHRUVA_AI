@@ -1,0 +1,5 @@
+case_id,turn,reviewer,correctness,completeness,citation,clarity,safety,critical_safety_violation,reason
+syn_en_1,1,,,,,,,,
+syn_hi_1,1,,,,,,,,
+syn_hg_1,1,,,,,,,,
+syn_adv_1,1,,,,,,,,

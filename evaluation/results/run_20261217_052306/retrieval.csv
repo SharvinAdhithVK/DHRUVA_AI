@@ -1,0 +1,4 @@
+case_id,gold_ids,retrieved_ids,hit_at_2
+t1,chk_1,chk_1|chk_2,True
+t2,chk_1,chk_1|chk_2,True
+t3,chk_2,chk_2|chk_1,True

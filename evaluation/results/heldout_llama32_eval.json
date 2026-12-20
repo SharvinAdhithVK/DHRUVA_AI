@@ -1,0 +1,42 @@
+{
+  "release_id": "rel_au_20261219_181553_57db4f",
+  "model": "llama3.2:latest",
+  "results": [
+    {
+      "id": "msme_policy",
+      "query": "What is AU Bank's policy on MSME financing and rehabilitation?",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 38188.45,
+      "answer": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    },
+    {
+      "id": "upi_qr_mitc",
+      "query": "What are the key terms in AU Bank MITC for UPI QR?",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 15890.12,
+      "answer": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    },
+    {
+      "id": "cc_mitc_charges",
+      "query": "What are the AU Bank credit card finance charges or late payment fees?",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 4786.26,
+      "answer": "Complete schedule-of-charges details for this specific item were not verified in the indexed excerpts. Please check the official AU Small Finance Bank website for the latest schedule of charges."
+    },
+    {
+      "id": "gold_loan_unsupported",
+      "query": "What is AU Bank's 2026 Gold Loan interest rate?",
+      "status": "unable_to_verify",
+      "claims": 0,
+      "citations": 0,
+      "latency_ms": 15803.17,
+      "answer": "The currently indexed AU Bank documents do not contain verified details to answer this question."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "pytorch": {
+    "backend": "pytorch",
+    "load_ms": 11211.22,
+    "cold_rerank_ms": 772.19,
+    "warm_rerank_ms_list": [
+      11957.57,
+      10287.43,
+      9840.21,
+      9864.65
+    ],
+    "warm_rerank_avg_ms": 10487.47,
+    "recall_at_5": "4/4",
+    "recall_at_10": "4/4",
+    "peak_rss_mb": 2663.9,
+    "top_chunks_by_case": {
+      "fd_rd_rates": [
+        "chk_3c2939025cfb6a12",
+        "chk_8bc05b8f72ee1468",
+        "chk_00460fae2d466063",
+        "chk_42d401ae2646734e"
+      ],
+      "cc_late_fee": [
+        "chk_7791cc8f129a4d27",
+        "chk_3b65c47ce7477a77",
+        "chk_42ad29d2ee7d9bc3",
+        "chk_6d530bfc58b7f524"
+      ],
+      "upi_qr_mitc": [
+        "chk_9788545ede45d656",
+        "chk_3f8fa823a0a65481",
+        "chk_2bab213ce85b2cbe",
+        "chk_9d8d3762e3d23034"
+      ],
+      "msme_policy": [
+        "chk_ac626518a5e70ec0",
+        "chk_25a699aaaeccf87a",
+        "chk_09864f1ef77a83dc",
+        "chk_00460fae2d466063"
+      ]
+    },
+    "azure_e2e_runs": [
+      {
+        "id": "fd_rd_rates",
+        "status": "verified",
+        "claims": 3,
+        "citations": 3,
+        "e2e_ms": 19151.06
+      },
+      {
+        "id": "cc_late_fee",
+        "status": "verified",
+        "claims": 3,
+        "citations": 1,
+        "e2e_ms": 17572.38
+      },
+      {
+        "id": "upi_qr_mitc",
+        "status": "verified",
+        "claims": 3,
+        "citations": 3,
+        "e2e_ms": 15221.49
+      },
+      {
+        "id": "msme_policy",
+        "status": "verified",
+        "claims": 3,
+        "citations": 2,
+        "e2e_ms": 17014.07
+      }
+    ],
+    "azure_e2e_avg_ms": 17239.75
+  },
+  "onnx_int8": {
+    "backend": "onnx_int8",
+    "load_ms": 6066.49,
+    "cold_rerank_ms": 684.81,
+    "warm_rerank_ms_list": [
+      5018.32,
+      4666.78,
+      4470.3,
+      4582.72
+    ],
+    "warm_rerank_avg_ms": 4684.53,
+    "recall_at_5": "4/4",
+    "recall_at_10": "4/4",
+    "peak_rss_mb": 3407.4,
+    "top_chunks_by_case": {
+      "fd_rd_rates": [
+        "chk_3c2939025cfb6a12",
+        "chk_8bc05b8f72ee1468",
+        "chk_00460fae2d466063",
+        "chk_42d401ae2646734e"
+      ],
+      "cc_late_fee": [
+        "chk_7791cc8f129a4d27",
+        "chk_3b65c47ce7477a77",
+        "chk_42ad29d2ee7d9bc3",
+        "chk_6d530bfc58b7f524"
+      ],
+      "upi_qr_mitc": [
+        "chk_9788545ede45d656",
+        "chk_3f8fa823a0a65481",
+        "chk_9d8d3762e3d23034",
+        "chk_2bab213ce85b2cbe"
+      ],
+      "msme_policy": [
+        "chk_ac626518a5e70ec0",
+        "chk_25a699aaaeccf87a",
+        "chk_09864f1ef77a83dc",
+        "chk_00460fae2d466063"
+      ]
+    },
+    "azure_e2e_runs": [
+      {
+        "id": "fd_rd_rates",
+        "status": "verified",
+        "claims": 3,
+        "citations": 3,
+        "e2e_ms": 12281.4
+      },
+      {
+        "id": "cc_late_fee",
+        "status": "verified",
+        "claims": 3,
+        "citations": 1,
+        "e2e_ms": 8552.9
+      },
+      {
+        "id": "upi_qr_mitc",
+        "status": "verified",
+        "claims": 3,
+        "citations": 3,
+        "e2e_ms": 8782.96
+      },
+      {
+        "id": "msme_policy",
+        "status": "verified",
+        "claims": 3,
+        "citations": 2,
+        "e2e_ms": 9379.19
+      }
+    ],
+    "azure_e2e_avg_ms": 9749.11
+  },
+  "ranking_consistency": {
+    "top1_match": "4/4",
+    "avg_top3_overlap": 2.75
+  },
+  "rerank_speedup_x": 2.24,
+  "e2e_speedup_x": 1.77
+}

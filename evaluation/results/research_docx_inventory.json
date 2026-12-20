@@ -1,0 +1,1941 @@
+{
+  "active_release_id": "rel_au_20261219_181553_57db4f",
+  "indexed_primary_pdfs": 11,
+  "indexed_chunks": 194,
+  "offline_manifest_docs": 13,
+  "research_docx_read": 10,
+  "research_docx_summaries": [
+    {
+      "filename": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "paragraphs": 395,
+      "tables": 14,
+      "headings": 35,
+      "urls_found": 49
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "paragraphs": 1764,
+      "tables": 0,
+      "headings": 682,
+      "urls_found": 111
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "paragraphs": 326,
+      "tables": 0,
+      "headings": 120,
+      "urls_found": 61
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_2_Cards_and_Retail_Loans.docx",
+      "paragraphs": 311,
+      "tables": 0,
+      "headings": 120,
+      "urls_found": 56
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_3_Digital_Banking_and_Customer_Support.docx",
+      "paragraphs": 304,
+      "tables": 0,
+      "headings": 120,
+      "urls_found": 50
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_5_Policies_Forms_and_Disclosures.docx",
+      "paragraphs": 301,
+      "tables": 0,
+      "headings": 120,
+      "urls_found": 60
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_6_Retail_Digital_Banking_and_Service_Requests.docx",
+      "paragraphs": 1752,
+      "tables": 0,
+      "headings": 676,
+      "urls_found": 108
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_7_Cards_Credit_and_Loan_Servicing.docx",
+      "paragraphs": 1788,
+      "tables": 0,
+      "headings": 694,
+      "urls_found": 107
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_8_Business_Banking_and_Merchant_Operations.docx",
+      "paragraphs": 1776,
+      "tables": 0,
+      "headings": 688,
+      "urls_found": 105
+    },
+    {
+      "filename": "DHRUVA_AI_Volume_9_Deposits_Accounts_Insurance_and_Global_Banking.docx",
+      "paragraphs": 1778,
+      "tables": 0,
+      "headings": 689,
+      "urls_found": 106
+    }
+  ],
+  "unique_extracted_urls": 710,
+  "classification_unique_urls": {
+    "category_A_verified_primary": 1,
+    "category_B_official_ref_unverified": 706,
+    "category_C_unsupported_or_external": 3
+  },
+  "classification_url_mentions": {
+    "A": 3,
+    "B": 807,
+    "C": 3
+  },
+  "high_risk_unverified_statements_quarantined": 724,
+  "category_A_urls": [
+    "https://www.au.bank.in/content-fragmnets/pdf/service-fees/loan/schedule-of-charges-personal-loan-schedule-of-charges-personal-loan.pdf"
+  ],
+  "sample_category_B_urls": [
+    "https://sr.au.bank.in/forex-rates-card",
+    "https://www.au.bank.in",
+    "https://www.au.bank.in//personal-banking/digital-banking/video-banking",
+    "https://www.au.bank.in//personal-banking/savings-account",
+    "https://www.au.bank.in/aadhaar-services",
+    "https://www.au.bank.in/about-us/media-centre",
+    "https://www.au.bank.in/aof-non-individual-tab-english-current_account_opening_form_non%20individual%20english.pdf",
+    "https://www.au.bank.in/apply-now/personal/cards",
+    "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf#page=2",
+    "https://www.au.bank.in/as/campaign/lit-product-guide.pdf#page=3",
+    "https://www.au.bank.in/as/notice-board-language/schedule-of-charges--credit-card/english.pdf#page=10",
+    "https://www.au.bank.in/au-forms",
+    "https://www.au.bank.in/au-small-finance-bank-and-fincare-small-finance-bank-merger",
+    "https://www.au.bank.in/au-vehical-loan-application-form-au-vehical-loan-application-form.pdf",
+    "https://www.au.bank.in/blogs/all-you-need-to-know-about-debit-cards",
+    "https://www.au.bank.in/blogs/can-you-customize-your-credit-card",
+    "https://www.au.bank.in/blogs/current-account-a-must-have-for-all-businesses",
+    "https://www.au.bank.in/blogs/current-account-vs-capital-account",
+    "https://www.au.bank.in/blogs/difference-between-credit-card-and-debit-card",
+    "https://www.au.bank.in/blogs/difference-between-credit-card-and-personal-loan",
+    "https://www.au.bank.in/blogs/difference-between-credit-card-network-and-card-issuer",
+    "https://www.au.bank.in/blogs/difference-between-mutual-funds-and-recurring-deposits",
+    "https://www.au.bank.in/blogs/difference-between-nre-nro-fds-fixed-deposit",
+    "https://www.au.bank.in/blogs/difference-between-personal-loan-epf-advance",
+    "https://www.au.bank.in/blogs/difference-between-rupay-credit-card-and-rupay-prepaid-card",
+    "https://www.au.bank.in/blogs/difference-between-tax-planning-and-tax-management",
+    "https://www.au.bank.in/blogs/differences-between-tax-saving-fixed-deposits-and-savings-accounts",
+    "https://www.au.bank.in/blogs/different-types-of-car-loans-and-their-eligibility-criteria",
+    "https://www.au.bank.in/blogs/factors-affecting-personal-loan-eligibility",
+    "https://www.au.bank.in/blogs/financial-literacy"
+  ],
+  "primary_urls_in_release": [
+    "https://www.au.bank.in/as/as/credit-cards/mitc%28with-schedule-of-charges%29.pdf",
+    "https://www.au.bank.in/as/credit-cards/credit-card-member-agreement.pdf",
+    "https://www.au.bank.in/as/pdf/au-spont-credit-card/au-small-finance-bank-cc-airport-lounge-terms-conditions.pdf",
+    "https://www.au.bank.in/content-fragmnets/pdf/service-fees/debit-card/Debit-Card-SOC.pdf",
+    "https://www.au.bank.in/content-fragmnets/pdf/service-fees/loan/Schedule-of-Charges-personal-loan-Schedule-of-Charges-personal-loan.pdf",
+    "https://www.au.bank.in/notice-board-language/extract-of-policy-on-financing-and-rehabilitation-to-micro,-small-and-medium-enterprises-(msme)/English.pdf",
+    "https://www.au.bank.in/pdfs/press-release/2026/Press-Note_AU-Small-Finance-Bank-raises-FD-and-RD-interest-rates.pdf",
+    "https://www.au.bank.in/pdfs/press-release/2026/Press-Release_AU-Small-Finance-Bank-Increases-Deposit-Rates.pdf",
+    "https://www.au.bank.in/terms-and-conditions/general_tc_latest-general-terms-conditions.pdf",
+    "https://www.au.bank.in/terms-and-conditions/mitc-for-upi-qr-mitc-for-upi-qr.pdf",
+    "https://www.au.bank.in/terms-and-conditions/terms_and_conditions_UPI-UPI-Terms-Condition.pdf"
+  ],
+  "inventory": [
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-3e9d66c0400c81918172bdc93e72d14e_9e46957d7fb88191adf09a173ac95e10&account_id=personal",
+      "referenced_official_document": null,
+      "evidence_availability": "non_au_or_unverified_provenance",
+      "effective_date": null,
+      "classification": "C",
+      "verification_status": "excluded"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-77c46360628c819198d4f164cafe1cda_9e46957d7fb88191adf09a173ac95e10&account_id=personal",
+      "referenced_official_document": null,
+      "evidence_availability": "non_au_or_unverified_provenance",
+      "effective_date": null,
+      "classification": "C",
+      "verification_status": "excluded"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-8298de6793a4819191cc56d51e06cc84_9e46957d7fb88191adf09a173ac95e10&account_id=personal",
+      "referenced_official_document": null,
+      "evidence_availability": "non_au_or_unverified_provenance",
+      "effective_date": null,
+      "classification": "C",
+      "verification_status": "excluded"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/au-forms",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/au-small-finance-bank-and-fincare-small-finance-bank-merger",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/business-banking",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/business-banking/digital-trade",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/cards/commercial-credit-card/documents",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/cards/credit-card/documents",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/faqs-for-au-fastag",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/recurring-deposits-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/savings-account-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/investors/annual-reports",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/investors/quarterly-reports",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/loans-faq",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/notice-board",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/nri-banking",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/officially-valid-documents-for-kyc",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/payment-channel-migration-from-fincare",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/credit-cards",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/current-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/debit-cards",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/digital-banking/au-0101-app/services-list",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/digital-banking/au-0101-mobile-banking-app/faqs",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/digital-banking/payments/upi",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/digital-banking/video-banking",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/home-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/insurance-service/claims",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/mutual-funds",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/personal-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/savings-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/savings-account/salary-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/term-deposits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/premium-banking",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/privacy-policy",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/report-unauthorised-transactions",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/robots.txt",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/safe-banking-page",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/service-fee",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/sitemap-index.xml",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/support/contact-us",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/support/contact-us/business/accounts",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/support/contact-us/raise-complaint",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/support/contact-us/retail/accounts",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_AU_Bank_Website_Research_and_Knowledge_Base.docx",
+      "source_url": "https://www.au.bank.in/terms-and-conditions",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/AU-Vehical-loan-application-form-au-vehical-loan-application-form.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/aadhaar-services",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/aof-non-individual-tab-english-Current_account_opening_form_non%20individual%20English.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/au-forms",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/current-account-vs-capital-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/difference-between-mutual-funds-and-recurring-deposits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/difference-between-nre-nro-fds-fixed-deposit",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/difference-between-personal-loan-epf-advance",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/difference-between-tax-planning-and-tax-management",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-apply-for-an-overdraft-facility",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-build-diversified-investment-portfolio-with-fixed-deposits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-calculate-fixed-deposit-returns-au-small-finance-bank-formula",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-calculate-interest-on-a-savings-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-calculate-personal-loan-emi-step-by-step-guide",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-calculate-personal-loan-emi-using-excel",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-calculate-the-emis-for-a-home-loan-of-20-lakhs",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-calculate-the-loan-to-value-ltv-ratio-for-your-gold-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-change-the-emi-date-for-a-personal-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-change-your-savings-account-contact-information-instantly",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-check-your-personal-loan-statement",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-claim-tax-benefits-on-your-car-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-claim-unclaimed-deposits-from-banks",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-close-a-fixed-deposit-on-maturity",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-convert-a-savings-account-to-a-salary-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-deactivate-close-a-fastag-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-do-a-wire-transfer-in-6-simple-steps",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-get-a-personal-loan-without-visiting-the-branch",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-get-monthly-income-from-fixed-deposits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-get-qualified-for-a-personal-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-handle-tds-on-fixed-deposits-in-india",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-improve-your-credit-score-top-5-tips-to-save-yourself-from-bad-credit-profile",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-invest-in-recurring-deposit-in-the-name-of-minor-child",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-make-most-of-credit-card-and-debit-card-offers-during-festive-season",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-manage-your-income-and-savings-through-debit-cards",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-manage-your-savings-account-remotely",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-monitor-and-manage-savings-account-through-mobile-banking-app",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-open-savings-account-with-video-kyc",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-pay-corporate-income-tax-online",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-pay-credit-card-bills-using-your-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-pay-income-tax-online-for-salaried-self-employed-individuals",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-reactivate-an-inactive-or-dormant-savings-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-renew-fixed-deposit-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-restart-recurring-payments-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-set-up-an-auto-debit-feature-for-your-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-stop-recurring-payments-on-a-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-switch-a-bank-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-track-your-international-transfer-in-real-time-with-au-remit",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-unblock-your-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-use-debit-card-internationally",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-use-savings-account-to-save-for-childs-future-expenses",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-use-savings-account-to-send-money-overseas",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/safe-banking",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-a-central-know-your-customer-or-ckyc",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-a-debit-card-how-debit-cards-work",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-a-fastag-statement-and-how-to-download-it",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-a-top-up-home-loan-and-how-this-works",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-a-wire-transfer",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-advance-tax",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-business-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-credit-card-limit-and-why-does-it-matter",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-current-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-cvv-number-on-a-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-difference-between-inactive-or-dormant-bank-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-health-insurance-and-its-benefits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-high-yield-savings-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-home-loan-amortization-schedule-and-how-it-works",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-home-loan-and-types-of-home-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-home-loan-insurance",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-home-loan-stamp-duty-its-registration-rates-charges",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-liberalized-remittance-scheme",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-ltv-ratio-in-home-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-margin-money-in-home-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-overdraft-facility-in-a-current-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-personal-loan-sanction-letter",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-pre-approved-loan-and-how-to-get-one",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-principal-amount-in-home-loan",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-real-estate-regulatory-authority-rera-act",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-recurring-deposit-and-how-to-calculate-its-returns",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-recurring-deposits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-remittance",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-roi-for-home-loan-and-how-to-calculate-it",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-small-business-loan-and-its-advantages",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-the-deposit-limit-in-small-finance-bank",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-the-difference-between-a-pin-and-a-cvv-number-of-debit-card",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-the-difference-between-current-and-savings-accounts",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-the-difference-between-fixed-deposits-and-mutual-funds",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-the-pos-withdrawal-limit-on-debit-cards-in-india",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-upi-on-credit-cards",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/blogs/what-is-virtual-debit-card-its-benefits",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/cards/credit-card/documents",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/loan/SOC_Gold-Loan.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/loan/Schedule-of-Charges-personal-loan-Schedule-of-Charges-personal-loan.pdf",
+      "referenced_official_document": "f769de84c67f4271_Schedule-of-Charges-personal-loan-Schedule-of-Charges-personal-loan",
+      "evidence_availability": "verified_primary_pdf_in_release",
+      "effective_date": "2026-12-19T18:15:53.306747",
+      "classification": "A",
+      "verification_status": "verified"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/loan/soc-homeloan-home-loan-soc.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/deceased-claim-settlement",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/fastag-fastag-term_hindi-and-english.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/locker-agreements",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/notice-board",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/notice-board/notice-board-folder-3/deposit-policy-english.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/officially-valid-documents-for-kyc",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/payment-channel-migration-from-fincare",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/pdf/au-forms/account-opening-forms/safe-deposit-locker-form.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/pdf/au-forms/customer-service-forms/customer-updation-re-kyc-profile-form_individual_english_oct-2025.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/pdfs/Summary-of-FX-Services.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/personal-banking/digital-banking/online-banking/whatsapp-banking/terms-and-conditions",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/privacy-policy",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/report-unauthorised-transactions",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/safe-banking",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/safe-banking-page",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/service-fee",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_10_Customer_Education_Security_and_Bank_Policies.docx",
+      "source_url": "https://www.au.bank.in/terms-and-conditions",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in//personal-banking/savings-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/FD%20Form%20for%20Individuals-FD-for-individuals-June-24.pdf#page=3",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/Recurring%20Deposit%20Account%20Opening%20Form-RD-Individual-English-June-23-copy.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/aof-non-individual-tab-english-Current_account_opening_form_non%20individual%20English.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/blogs/current-account-a-must-have-for-all-businesses",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/blogs/differences-between-tax-saving-fixed-deposits-and-savings-accounts",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/blogs/how-to-open-au-small-finance-bank-savings-account-in-a-few-steps",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/blogs/myths-and-truths-about-salary-account",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/charges-fees-BSBDA-Savings-Account%20-BSBDA-Savings-Account.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/faq/fcnr/fcnr-au-form-%28english%29.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/current-account/fixed-deposit-overdraft-soc-fixed-deposit-overdraft-soc.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/fincare/savings-account/SOC-Smart-Saver-Savings-Account-May-2025-digital%20%281%29.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/savings-account/consolidated-SOC-Resident-Savings-Accounts-EN.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/savings-account/consolidated-SOC-Resident-Savings-Accounts-EN.pdf#page=2",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/savings-account/consolidated-SOC-Resident-Savings-Accounts-EN.pdf#page=3",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/savings-account/old/Vikaas-Savings-Account.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/content-fragmnets/pdf/service-fees/savings-account/old/kids-savings-account.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/au-fcnr",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/green-fd-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/recurring-deposits-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/interest-rates/savings-account-interest-rates",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/mr/notice-board-language/recurring-deposit-rates/English.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board-language/deposit-policy/English.pdf#page=20",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board-language/deposit-policy/English.pdf#page=4",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board-language/deposit-policy/English.pdf#page=8",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board-language/rates-at-a-quick-glance/English.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board-language/rates-at-a-quick-glance/English.pdf#page=3",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board/notice-board-folder-3/deposit-policy-english.pdf#page=10",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/notice-board/notice-board-folfder-7/master-direction-responsible-business-conduct-direction-2025.pdf#page=58",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/officially-valid-documents-for-kyc",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/or/or/notice-board/notice-board-folder-4/Interest-Rate-for-Recurring-Deposit-Rates.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pa/content/dam/aubank/in/en/notice-board/notice-board-9/policy-for-settlement-of-claims-for-deceased-customers-july-2025-english.pdf#page=9",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pa/pdf/annual-report-fy26.pdf#page=102",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pa/pdf/terms-and-conditions/terms-conditions-odfd.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pdf/au-forms/account-opening-forms/aof-individuals_english_oct-2025.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pdf/au-forms/customer-service-forms/account-closure-form-english.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pdf/kisansa-faq.pdf#page=1",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    },
+    {
+      "research_document": "DHRUVA_AI_Volume_1_Savings_and_Deposits.docx",
+      "source_url": "https://www.au.bank.in/pdf/reporting/Green-Fixed-Deposit-Impact-Report-2025-26.pdf",
+      "referenced_official_document": null,
+      "evidence_availability": "official_url_unverified_cloudflare_or_not_indexed",
+      "effective_date": null,
+      "classification": "B",
+      "verification_status": "unverified_secondary_reference"
+    }
+  ]
+}

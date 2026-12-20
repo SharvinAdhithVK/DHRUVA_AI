@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DHRUVA AI — Host Website Integration Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem; background: #f8fafc; color: #0f172a; max-width: 960px; margin-inline: auto; }
+    .banner { background: #e2e8f0; padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1.5rem; font-size: 0.875rem; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: 8px; overflow-x: auto; font-size: 0.8rem; }
+    #dhruva-embed-slot { max-width: 440px; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <strong>DHRUVA AI hackathon prototype</strong> — Mock host page only (not an official AU Bank website).
+  </div>
+  <h1>Website Integration Demo</h1>
+  <p>Embed snippet using the versioned async loader (<code>dhruva-loader.v1.js</code>):</p>
+  <pre>&lt;div id="dhruva-embed-slot"&gt;&lt;/div&gt;
+&lt;script async src="/dhruva-loader.v1.js"
+  data-container-id="dhruva-embed-slot"
+  data-placement="bottom-right"
+  data-lang="en"&gt;&lt;/script&gt;</pre>
+
+  <div id="dhruva-embed-slot"></div>
+  <script async src="/dhruva-loader.v1.js" data-container-id="dhruva-embed-slot" data-placement="bottom-right" data-lang="en"></script>
+</body>
+</html>

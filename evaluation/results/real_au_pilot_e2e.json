@@ -1,0 +1,40 @@
+{
+  "is_synthetic_test": false,
+  "release_id": "rel_au_20261219_173125_6dc9af",
+  "documents": 3,
+  "chunks": 120,
+  "api_checks": {
+    "ready": {
+      "status": "ready",
+      "active_release": "rel_au_20261219_173125_6dc9af",
+      "redis": "disabled_or_unavailable"
+    },
+    "out_of_corpus_rejection": "verified",
+    "account_specific_refusal": "blocked"
+  },
+  "browser_checks": {
+    "english_real_citation": {
+      "status": "PASS",
+      "latency_ms": 58470.88
+    },
+    "hinglish_real_citation": {
+      "status": "PASS",
+      "latency_ms": 64589.41
+    },
+    "hindi_real_citation": {
+      "status": "PASS",
+      "latency_ms": 49784.73
+    },
+    "admin_real_release_visible": "PASS"
+  },
+  "latencies_ms": [
+    58470.88,
+    64589.41,
+    49784.73
+  ],
+  "summary": {
+    "p50_ms": 58470.88,
+    "max_ms": 64589.41,
+    "total_real_queries": 3
+  }
+}
