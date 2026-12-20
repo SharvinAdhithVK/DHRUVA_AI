@@ -32,20 +32,24 @@ export default function AdminDashboardPage() {
   const handleLogin = async (e) => {
     e.preventDefault();
     setStatusMsg('');
-    const res = await fetch(`${API_BASE}/api/v1/admin/login`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ username, password }),
-    });
-    if (!res.ok) {
-      setStatusMsg('Invalid admin credentials.');
-      return;
+    try {
+      const res = await fetch(`${API_BASE}/api/v1/admin/login`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username, password }),
+      });
+      if (!res.ok) {
+        setStatusMsg(`Admin login failed (${res.status}). Check credentials or bootstrap status.`);
+        return;
+      }
+      const data = await res.json();
+      setToken(data.token);
+      setRole(data.role);
+      setPassword('');
+      await loadDashboard(data.token);
+    } catch {
+      setStatusMsg('Unable to reach backend API (check CORS_ORIGINS and VITE_API_URL).');
     }
-    const data = await res.json();
-    setToken(data.token);
-    setRole(data.role);
-    setPassword('');
-    await loadDashboard(data.token);
   };
 
   const handleLogout = async () => {

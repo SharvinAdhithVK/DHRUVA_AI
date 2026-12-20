@@ -157,6 +157,10 @@ class Settings(BaseSettings):
     @model_validator(mode="after")
     def _enforce_demo_safety(self) -> "Settings":
         self.DATABASE_URL = normalize_database_url(self.DATABASE_URL)
+        self.CORS_ORIGINS = [u.strip().rstrip("/") for u in self.CORS_ORIGINS if u and u.strip()]
+        self.ALLOWED_HOST_ORIGINS = [
+            u.strip().rstrip("/") for u in self.ALLOWED_HOST_ORIGINS if u and u.strip()
+        ]
         self.CHROMA_PERSIST_DIR = _resolve_project_path(self.CHROMA_PERSIST_DIR)
         self.EMBED_CACHE_DIR = _resolve_project_path(self.EMBED_CACHE_DIR)
         self.HF_HOME = _resolve_project_path(self.HF_HOME)
